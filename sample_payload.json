@@ -1,0 +1,48 @@
+{
+  "core": {
+    "hemoglobin_g_dl": 10.8,
+    "wbc_k_ul": 3.1,
+    "platelets_k_ul": 128,
+    "esr_mm_h": 58,
+    "crp_mg_dl": 0.6,
+    "creatinine_mg_dl": 0.9,
+    "egfr_ml_min_173": 95,
+    "upcr_g_g": 2.1,
+    "c3_mg_dl": 52,
+    "c4_mg_dl": 7,
+    "ana_titer": "1:1280",
+    "ana_pattern": "homogeneous",
+    "anti_dsDNA_IU_ml": 180,
+    "anti_Sm_positive": true,
+    "anti_RNP_positive": false,
+    "anti_SSA_positive": true,
+    "anti_SSB_positive": false,
+    "lac_ratio_drvvt": 1.32,
+    "acl_IgG_GPL": 72,
+    "anti_b2GPI_IgG_units": 98,
+    "igg_mg_dl": 2100
+  },
+  "expanded": {
+    "ifn_signature_score": 7.5,
+    "cd19_bcells_abs_k_ul": 0.18,
+    "plasmablasts_abs_k_ul": 0.12,
+    "cd38hi_plasma_cells_abs_k_ul": 0.08,
+    "tregs_abs_k_ul": 0.028,
+    "vitd_25oh_ng_ml": 16,
+    "dhea_s_ug_dl": 95,
+    "testosterone_ng_dl": null,
+    "prolactin_ng_ml": 28,
+    "ebv_vca_IgG_positive": true,
+    "ebv_ea_positive": true,
+    "ebv_pcr_copies_ml": 1200,
+    "c4_copy_number_low": true
+  },
+  "context": {
+    "sex": "female",
+    "age_years": 29,
+    "sle_dai": 16,
+    "has_thrombosis_history": true,
+    "uv_photosensitivity": true,
+    "smoking_status": "never"
+  }
+}
